@@ -1,0 +1,14 @@
+body {
+  background-color: black;
+}
+label {
+  color: white;
+}
+.form-text {
+  color: white;
+}
+h1 {
+  color: white;
+  text-align: center;
+  font-family: 'Segoe UI', 'Open Sans', 'Helvetica Neue', sans-serif;
+}
